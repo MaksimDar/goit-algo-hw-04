@@ -1,7 +1,7 @@
 def total_salary(path_to_salary):
     try:
         with open(path_to_salary, 'r', encoding='utf-8') as fh:
-            total_salary = 0
+            total_salary = 0.0
             amount_of_workers = 0
             for item in fh:
                 list_workers = item.split(',')
